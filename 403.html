@@ -1,0 +1,171 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>403 forbidden</title>
+    <link rel="shortcut icon" type="image/x-icon" href="./assets/xd.png">
+
+    <meta property="og:title" content="403 — aisultan's site">
+    <meta property="og:description" content="directory is forbidden!.">
+    <meta name="description" content="forbidden">
+    <meta name="author" content="aisultangd">
+    <meta name="keywords" content="403, forbidden, GD, Geometry Dash, aisultangd, cat">
+
+    <style>
+        body {
+            min-height: 100vh;
+            margin: 0;
+            color: #323338;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                         "Helvetica Neue", Arial, sans-serif;
+            background: #111;
+        }
+
+        #bgimg {
+            position: fixed;
+            inset: 0;
+            z-index: -2;
+            background:
+                linear-gradient(rgba(15, 18, 25, .48), rgba(15, 18, 25, .62)),
+                url("https://aisultangd.pages.dev/assets/bg.jpg") center / cover no-repeat;
+        }
+
+        .navbar {
+            position: relative;
+            height: 70px;
+            width: 100%;
+            background: #323338;
+            box-shadow: 0 3px 14px rgba(0,0,0,.22);
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            height: 70px;
+            padding: 0 26px;
+            color: #fff;
+            font-weight: 700;
+            letter-spacing: .3px;
+            text-decoration: none;
+        }
+
+        .brand span { color: #38c9e8; }
+
+        .container {
+            width: min(900px, calc(100% - 36px));
+            margin: clamp(48px, 9vh, 110px) auto 60px;
+            padding: clamp(28px, 5vw, 54px);
+            text-align: center;
+            background: rgba(255,255,255,.96);
+            border: 7px solid #323338;
+            border-radius: 20px;
+        }
+
+        .error-code {
+            margin: 0;
+            color: #32c7e6;
+            font-size: clamp(64px, 12vw, 112px);
+            line-height: .95;
+            font-weight: 900;
+            letter-spacing: -6px;
+            text-shadow: 4px 5px 0 #d8f7ff;
+        }
+
+        h1 {
+            margin: 18px 0 8px;
+            font-size: clamp(25px, 4vw, 36px);
+        }
+
+        .message {
+            margin: 0 auto;
+            max-width: 540px;
+            color: #656873;
+            font-size: 17px;
+            line-height: 1.65;
+        }
+
+        .cat {
+            display: block;
+            width: min(260px, 65vw);
+            height: auto;
+            margin: 22px auto 8px;
+            image-rendering: auto;
+            filter: drop-shadow(0 8px 0 rgba(0,0,0,.08));
+        }
+
+        .cat-caption {
+            margin: 0 0 26px;
+            color: #777b85;
+            font-size: 14px;
+        }
+
+        .home-link {
+            display: inline-block;
+            padding: 13px 25px;
+            color: #fff;
+            background: #32c7e6;
+            border: 3px solid #202329;
+            border-radius: 10px;
+            font-size: 15px;
+            font-weight: 750;
+            text-decoration: none;
+            transition: transform .18s ease, background .18s ease, box-shadow .18s ease;
+            box-shadow: 0 5px 0 #202329;
+        }
+
+        .home-link:hover {
+            background: #20afd0;
+            transform: translateY(-2px);
+            box-shadow: 0 7px 0 #202329;
+        }
+
+        .home-link:active {
+            transform: translateY(3px);
+            box-shadow: 0 2px 0 #202329;
+        }
+
+        .footer {
+            margin-top: 30px;
+            color: #9296a0;
+            font-size: 12px;
+        }
+
+        @keyframes appear {
+            from { opacity: 0; transform: translateY(16px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @media (max-width: 520px) {
+            .navbar, .brand { height: 58px; }
+            .container { border-width: 5px; }
+            .error-code { letter-spacing: -3px; }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *, *::before, *::after {
+                animation-duration: .01ms !important;
+                transition-duration: .01ms !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div id="bgimg" aria-hidden="true"></div>
+
+    
+
+    <main class="container">
+        
+        <h1>forbidden!</h1>
+        <p class="message">
+            you don't have permission to access this directory.
+        </p>
+
+        <img class="cat" src="https://aisultangd.pages.dev/assets/cat-403.png" alt="a">
+
+        <p class="cat-caption">even this little cat forbidding directory (cats sprites by reemigd, pls don't say its stolen)</p>
+        
+    </main>
+
+
+</body></html>
