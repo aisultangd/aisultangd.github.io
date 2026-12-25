@@ -4,391 +4,416 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>aisultangd's website</title>
-<link rel="shortcut icon" type="image/x-icon" href="./assets/xd.png">
-<link rel="canonical" href="https://aisultangd.github.io">
+
+<link rel="shortcut icon" type="image/x-icon" href="https://aisultangd.github.io/assets/xd.png">
+
 <meta property="og:title" content="aisultan's site">
-<meta property="og:description" content="aisultan's official website">
-<meta name="description" content="aisultangd's website :3">
+<meta property="og:description" content="aisultan's website">
+<meta name="description" content="aisultangd's personal website :3">
 <meta name="author" content="aisultangd">
 <meta name="keywords" content="GD, Geometry Dash, GMD, aisultangd, cat">
 
 <style>
-*{box-sizing:border-box}
 
-body{
-    min-height:100vh;
-    margin:0;
-    padding:0;
-    color:#323338;
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-    background:#111;
+
+@font-face {
+    font-family: "3967";
+    src: url("https://aisultangd.github.io/assets/3967.ttf") format("truetype");
+    font-display: swap;
 }
 
-#bgimg{
-    position:fixed;
-    inset:0;
-    z-index:-2;
-    background:
-    linear-gradient(rgba(15,18,25,.45),rgba(15,18,25,.58)),
-    url("https://aisultangd.github.io/assets/bg.jpg") center/cover no-repeat;
+* {
+    box-sizing: border-box;
+    font-family: "3967", sans-serif;
 }
 
-#snow{
-    position:fixed;
-    inset:0;
-    width:100%;
-    height:100%;
-    pointer-events:none;
-    z-index:10;
+html {
+    scroll-behavior: smooth;
 }
 
-/* NAVBAR */
-.navbar{
-    position:relative;
-    z-index:11;
-    display:flex;
-    align-items:center;
-    justify-content:flex-end;
-    min-height:70px;
-    padding-left:170px;
-    background:#323338;
-    box-shadow:0 3px 14px rgba(0,0,0,.22);
-}
-
-.navimgcont{
-    position:absolute;
-    z-index:12;
-    top:0;
-    left:0;
-    display:grid;
-    place-items:center;
-    width:150px;
-    height:150px;
-    background:#424348;
-    border-radius:0 0 12px 0;
-    cursor:pointer;
-}
-
-.navimg{
-    display:block;
-    width:130px;
-    height:130px;
-    border-radius:10px;
-    object-fit:cover;
-}
-
-.navlink{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    align-self:stretch;
-    min-width:160px;
-    padding:0 20px;
-    color:white;
-    text-align:center;
-    text-decoration:none;
-    transition:background .2s;
-}
-
-.navlink:hover{
-    background:#424348;
-}
-
-.linebreak{
-    align-self:center;
-    width:1px;
-    height:38px;
-    background:linear-gradient(to bottom,transparent,rgba(150,150,150,.8),transparent);
-}
-
-.music-toggle:hover{
-    background:#32c7e6;
-    color:#202329;
-}
-
-.container{
-    position:relative;
-    z-index:1;
-    width:min(1000px,calc(100% - 36px));
-    margin:120px auto 60px;
-    background:rgba(255,255,255,.97);
-    border:7px solid #323338;
-    border-radius:20px;
-    box-shadow:0 18px 55px rgba(0,0,0,.28);
-}
-
-.text1{
-    padding:clamp(24px,5vw,48px);
-}
-
-.welcome{
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:24px;
-}
-
-.welcome-copy{
-    flex:1;
-    min-width:0;
-}
-
-h1{
-    margin:0 0 14px;
-    font-size:clamp(27px,4vw,38px);
-    line-height:1.2;
-}
-
-h3{
-    margin:28px 0 10px;
-    color:#323338;
-}
-
-p,li{
-    color:#626671;
-    font-size:16px;
-    line-height:1.7;
-}
-
-.accent{
-    color:#20b8d8;
-}
-
-.cat-mascot{
-    flex:0 0 auto;
-    width:min(230px,30%);
-    height:auto;
-    object-fit:contain;
-}
-
-hr{
-    height:2px;
-    margin:25px 0;
-    border:0;
-    background:linear-gradient(to right,#32c7e6,rgba(50,199,230,.08));
-}
-
-ul{
-    padding-left:24px;
-}
-
-li::marker{
-    color:#20b8d8;
-}
-
-.note{
-    display:inline-block;
-    margin-top:8px;
-    padding:10px 14px;
-    color:#59616b;
-    background:#eafaff;
-    border-left:4px solid #32c7e6;
-    border-radius:6px;
-}
-
-.footer{
-    margin-top:26px;
-    color:#9296a0;
-    font-size:12px;
-    text-align:center;
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    color: white;
+    overflow-x: hidden;
 }
 
 
-@media(max-width:650px){
-    .navbar{
-        justify-content:flex-end;
-        min-height:60px;
-        padding-left:100px;
+#bgimg {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+
+    background-image:
+        linear-gradient(
+            rgba(10, 20, 35, .55),
+            rgba(10, 20, 35, .55)
+        ),
+        url("https://aisultangd.github.io/assets/bg.jpg");
+
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.navbar {
+    position: relative;
+    z-index: 10;
+
+    width: 100%;
+    min-height: 75px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+    padding: 10px 20px;
+
+    background: rgba(20, 27, 38, .45);
+    backdrop-filter: blur(8px);
+
+    border-bottom: 1px solid rgba(255,255,255,.12);
+}
+
+.navlink {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 45px;
+    padding: 0 24px;
+
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 16px;
+
+    border-radius: 7px;
+    transition: color .2s, background .2s;
+}
+
+.navlink:hover,
+.navlink:focus-visible {
+    color: #32c7e6;
+    background: rgba(50,199,230,.10);
+}
+
+
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    position: absolute;
+    top: calc(100% + 5px);
+    right: 0;
+
+    min-width: 220px;
+    padding: 7px;
+
+    background: rgba(25, 35, 48, .97);
+    border: 1px solid rgba(255,255,255,.15);
+    border-radius: 9px;
+
+    box-shadow: 0 10px 30px rgba(0,0,0,.3);
+
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(5px);
+
+    transition: opacity .2s, visibility .2s, transform .2s;
+}
+
+.dropdown:hover .dropdown-menu,
+.dropdown:focus-within .dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.dropdown-menu a {
+    display: block;
+    padding: 12px 14px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+
+    border-radius: 5px;
+    transition: color .2s, background .2s;
+}
+
+.dropdown-menu a:hover,
+.dropdown-menu a:focus-visible {
+    color: #32c7e6;
+    background: rgba(50,199,230,.12);
+}
+
+
+.container {
+    width: min(1050px, calc(100% - 40px));
+    margin: 100px auto 70px;
+}
+
+
+.introduction {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 40px;
+    padding: 30px 15px;
+}
+
+.intro-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.intro-text h1 {
+    margin: 0 0 20px;
+
+    color: white;
+    font-size: clamp(35px, 5vw, 52px);
+    font-weight: normal;
+}
+
+.intro-text p {
+    margin: 12px 0;
+
+    color: white;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.cat {
+    width: min(270px, 30%);
+    height: auto;
+    object-fit: contain;
+}
+
+
+hr {
+    height: 1px;
+    margin: 35px 0;
+
+    border: 0;
+    background: rgba(255,255,255,.4);
+}
+
+
+.projects-title {
+    margin: 0 0 30px;
+
+    color: white;
+    font-size: clamp(34px, 5vw, 48px);
+    font-weight: normal;
+}
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.project {
+    display: block;
+    padding: 25px;
+
+    color: white;
+    text-decoration: none;
+
+    background: rgba(20, 30, 43, .65);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 12px;
+
+    transition: border-color .2s, background .2s, transform .2s;
+}
+
+.project:hover {
+    border-color: #32c7e6;
+    background: rgba(50,199,230,.13);
+    transform: translateY(-3px);
+}
+
+.project h3 {
+    margin: 0 0 12px;
+
+    color: white;
+    font-size: 23px;
+    font-weight: normal;
+}
+
+.project p {
+    margin: 0;
+
+    color: rgba(255,255,255,.8);
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+
+.footer {
+    margin-top: 55px;
+    padding: 20px 0;
+
+    color: rgba(255,255,255,.75);
+    text-align: center;
+    font-size: 13px;
+
+    border-top: 1px solid rgba(255,255,255,.2);
+}
+
+
+@media(max-width: 650px) {
+
+    .navbar {
+        flex-wrap: wrap;
+        gap: 2px;
+        padding: 10px 5px;
     }
 
-    .navimgcont{
-        width:90px;
-        height:90px;
+    .navlink {
+        min-height: 40px;
+        padding: 0 12px;
+        font-size: 14px;
     }
 
-    .navimg{
-        width:74px;
-        height:74px;
+    .dropdown-menu {
+        right: 0;
     }
 
-    .navlink{
-        min-width:0;
-        padding:0 12px;
-        font-size:13px;
+    .container {
+        margin-top: 55px;
     }
 
-    .linebreak{
-        height:30px;
+    .introduction {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 20px;
     }
 
-    .music-toggle{
-        margin:0 6px;
-        padding:8px;
-        font-size:11px;
+    .cat {
+        width: min(220px, 65%);
     }
 
-    .container{
-        margin-top:75px;
-        border-width:5px;
+    .projects {
+        grid-template-columns: 1fr;
     }
 
-    .welcome{
-        flex-direction:column-reverse;
-        text-align:center;
-    }
-
-    .cat-mascot{
-        width:min(190px,65%);
-    }
-
-    p,li{
-        font-size:15px;
-    }
 }
 
-@media(max-width:390px){
-    .navbar{
-        padding-left:82px;
-    }
-
-    .navlink{
-        padding:0 8px;
-        font-size:12px;
-    }
-}
 </style>
 </head>
 
 <body>
 
-<div id="bgimg" aria-hidden="true"></div>
-
-<canvas id="snow"></canvas>
+<div id="bgimg"></div>
 
 
 <nav class="navbar">
-    <div class="linebreak"></div>
 
-    <a class="navlink" href="https://discord.com/users/1514983468512051282">
-        <b>contact</b>
+    <a class="navlink" href="https://aisultangd.github.io">
+        home
     </a>
 
-    <div class="linebreak"></div>
+    <a class="navlink" href="https://discord.com/users/1514983468512051282">
+        contact
+    </a>
+
+    <a class="navlink" href="https://gdbrowser.com/u/aisultangmd">
+        gd profile
+    </a>
+
+    <div class="dropdown">
+
+            others⌄
+        </a>
+
+        <div class="dropdown-menu">
+
+            <a href="https://tk.5v.pl/aisultan/short-link">
+                short link
+            </a>
+
+        </div>
+
+    </div>
 
 </nav>
 
-<a class="navimgcont" href="index.html" aria-label="Go to homepage">
-    <img class="navimg" src="./assets/xd.png" alt="aisultangd logo">
-</a>
 
 <main class="container">
-<div class="text1">
 
-<section class="welcome">
-    <div class="welcome-copy">
-        <h1>welcome to the <span class="accent">aisultangd's site!</span></h1>
-        <p>A little corner of the internet for my projects, archives and Geometry Dash stuff.</p>
-    </div>
 
-    <img class="cat-mascot" src="./assets/cat.png" alt="cat :3">
-</section>
+    <section class="introduction">
 
-<hr>
+        <div class="intro-text">
 
-<h3>A bit about myself</h3>
+            <h1>hai im aisultangd!</h1>
 
-<p>I'm a uhhhhh elder-moderator of GDPS editor archive and owner FGDPS and GD 2.2 unlock archive but nobody cares :D</p>
+            <p>
+                sooooooooooooooooooo um my gender is male,
+                also i like cats! meow :3
+            </p>
 
-<p>some projects of mine are:</p>
+            <p>
+                also! i have projects!
+            </p>
 
-<ul>
-    <li>2.2 Unlocked Archive (now no)</li>
-    <li>FGDPS (FolouiGDPS)</li>
-</ul>
+        </div>
 
-<p class="note">be aware some of these are still in development (or no?), and gd 2.2 unlock archive shut down and closed, that all bye (:</p>
+        <img
+            class="cat"
+            src="https://aisultangd.github.io/assets/cat.png"
+            alt="cute blue cat"
+        >
 
-<hr>
+    </section>
 
-<div class="footer">aisultangd · thanks for visiting! ❄️</div>
+    <hr>
 
-</div>
+
+    <section id="projects">
+
+        <h2 class="projects-title">
+            my projects!
+        </h2>
+
+        <div class="projects">
+
+            <a class="project" href="https://folouigdps.ps.fhgdps.com">
+
+                <h3>FGDPS</h3>
+
+                <p>
+                    foloui started and im 2nd owner :)
+                </p>
+
+            </a>
+
+            <a class="project" href="https://huh.pp.ua/22unlockarchive">
+
+                <h3>GD 2.2 Unlocked archive</h3>
+
+                <p>
+                    yeah its smjs's gd 2.2 archive started by me and revived by ndrnmnk.
+                </p>
+
+            </a>
+
+        </div>
+
+    </section>
+
+    <footer class="footer">
+        aisultangd · thanks for visiting!
+    </footer>
+
 </main>
-
-
-<script>
-
-const canvas = document.getElementById("snow");
-const ctx = canvas.getContext("2d");
-
-let width, height;
-let flakes = [];
-
-function resizeSnow(){
-    const dpr = Math.min(window.devicePixelRatio || 1, 2);
-
-    width = window.innerWidth;
-    height = window.innerHeight;
-
-    canvas.width = width * dpr;
-    canvas.height = height * dpr;
-
-    canvas.style.width = width + "px";
-    canvas.style.height = height + "px";
-
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-
-    flakes = [];
-
-    const amount = Math.min(180, Math.floor(width / 7));
-
-    for(let i = 0; i < amount; i++){
-        flakes.push(createFlake(true));
-    }
-}
-
-function createFlake(randomY = false){
-    return {
-        x: Math.random() * width,
-        y: randomY ? Math.random() * height : -10,
-        radius: Math.random() * 3 + 1,
-        speed: Math.random() * 1.5 + 0.5,
-        wind: Math.random() * 0.7 - 0.35,
-        opacity: Math.random() * 0.6 + 0.3
-    };
-}
-
-function drawSnow(){
-    ctx.clearRect(0, 0, width, height);
-
-    for(let i = 0; i < flakes.length; i++){
-        const f = flakes[i];
-
-        ctx.beginPath();
-        ctx.arc(f.x, f.y, f.radius, 0, Math.PI * 2);
-
-        ctx.fillStyle = `rgba(255,255,255,${f.opacity})`;
-        ctx.fill();
-
-        f.y += f.speed;
-        f.x += f.wind;
-
-        if(f.y > height + 10){
-            flakes[i] = createFlake();
-        }
-
-        if(f.x > width + 10) f.x = -10;
-        if(f.x < -10) f.x = width + 10;
-    }
-
-    requestAnimationFrame(drawSnow);
-}
-
-window.addEventListener("resize", resizeSnow);
-
-resizeSnow();
-drawSnow();
-</script>
 </body>
 </html>
